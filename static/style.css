@@ -1,39 +1,113 @@
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    text-align: center;
+}
+
+/* Contenedor centrado */
+.botones-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
     margin-top: 80px;
 }
 
-.boton-menu {
-    display: block;
+/* Botones cuadrados */
+.boton-cuadrado {
     width: 150px;
-    margin: 15px auto;
-    padding: 12px;
-    background-color: #0077ff;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     color: white;
     text-decoration: none;
-    border-radius: 8px;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: bold;
-    transition: 0.3s;
+    border-radius: 5px;
 }
 
-.boton {
+/* Colores exactos */
+.boton1 {
+    background-color: #B00EB0;   /* fucsia */
+}
+
+.boton2 {
+    background-color: #8BC820;   /* verde */
+}
+
+/* Hover opcional */
+.boton-cuadrado:hover {
+    opacity: 0.85;
+}
+
+
+/* Tarjeta centrada como en la imagen */
+.card-form {
+    width: 60%;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Título del formulario */
+.card-form h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Labels */
+.card-form label {
     display: block;
-    width: 150px;
-    margin: 15px auto;
-    padding: 12px;
-    background-color: #0077ff;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
+    margin-top: 25px;
+    margin-bottom: 8px;
     font-size: 16px;
-    font-weight: bold;
-    transition: 0.3s;
 }
 
-.boton-menu:hover {
-    background-color: #005fcc;
+/* Inputs estilo grande como la imagen */
+.card-form input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Botón azul igual al de la imagen */
+.btn-submit {
+    margin-top: 30px;
+    padding: 12px 30px;
+    font-size: 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
     cursor: pointer;
+}
+
+.btn-submit:hover {
+    background: #0069d9;
+}
+
+/* Mensaje de resultado */
+.resultado {
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.resultado-box {
+    text-align: left;
+    margin-top: 30px;
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.resultado {
+    margin-top: 25px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
 }
